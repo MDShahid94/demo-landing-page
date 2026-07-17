@@ -27,7 +27,7 @@ export default function Page() {
         <div className="max-w-4xl w-full text-center space-y-8">
           <div className="space-y-4">
             <h1 className="text-5xl md:text-7xl font-bold tracking-tight text-balance">
-              Clean design, minimal distractions
+              Clean design, alive with possibility.
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
               A contemporary landing page showcasing the power of simplicity. Strategic whitespace, refined typography, and elegant restraint.
